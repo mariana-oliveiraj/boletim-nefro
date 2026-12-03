@@ -1,4 +1,4 @@
-# Boletim de Nefrologia
+# NefroLab
 
 Boletim diário com artigos, diretrizes e protocolos em nefrologia, atualizado todos os dias por volta das 11h (horário de Belém).
 
