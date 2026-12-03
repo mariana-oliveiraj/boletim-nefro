@@ -1,0 +1,6 @@
+# The site is plain static HTML that lives at the repository root.
+# `base = "/"` overrides a stale "Base directory" setting that pointed to a
+# non-existent `boletim-nefro/` subfolder and broke config resolution.
+[build]
+  base = "/"
+  publish = "."
